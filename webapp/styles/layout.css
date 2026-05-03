@@ -1,0 +1,124 @@
+.app-shell {
+  max-width: var(--layout-max);
+  margin: 0 auto;
+  padding: var(--space-lg);
+}
+
+.lesson-header {
+  display: flex;
+  gap: var(--space-lg);
+  align-items: start;
+  justify-content: space-between;
+  margin-bottom: var(--space-lg);
+  padding: var(--space-lg);
+  border: var(--border-default);
+  border-radius: var(--radius-lg);
+  background: rgba(255, 253, 248, 0.94);
+  box-shadow: var(--shadow-card);
+}
+
+.lesson-header__meta {
+  max-width: 48rem;
+}
+
+.lesson-header h1 {
+  margin-bottom: var(--space-xs);
+  font-size: clamp(1.8rem, 3vw, 2.8rem);
+  line-height: 1.1;
+}
+
+.lesson-subtitle {
+  margin-bottom: 0;
+  color: var(--color-muted);
+}
+
+.teacher-controls {
+  min-width: 18rem;
+  padding: var(--space-md);
+  border: var(--border-default);
+  border-radius: var(--radius-md);
+  background: var(--color-panel);
+}
+
+.teacher-controls h2 {
+  margin-bottom: var(--space-sm);
+  font-size: var(--font-size-300);
+}
+
+.teacher-controls__status {
+  margin-bottom: var(--space-sm);
+  color: var(--color-muted);
+}
+
+.teacher-controls__actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-sm);
+}
+
+.teacher-controls__actions button {
+  padding: var(--space-sm) var(--space-md);
+  border: var(--border-default);
+  border-radius: 999px;
+  background: var(--color-surface);
+  color: var(--color-ink);
+}
+
+.workspace {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(18rem, var(--teacher-panel-width));
+  gap: var(--space-lg);
+  align-items: start;
+}
+
+.lesson-main {
+  min-width: 0;
+}
+
+.tabpanels {
+  margin-top: var(--space-md);
+}
+
+.panel-shell {
+  min-height: 22rem;
+  padding: var(--space-xl);
+  border: var(--border-default);
+  border-radius: var(--radius-lg);
+  background: rgba(255, 255, 255, 0.92);
+  box-shadow: var(--shadow-card);
+}
+
+.panel-shell h2 {
+  margin-bottom: var(--space-sm);
+  font-size: var(--font-size-400);
+}
+
+.panel-shell > *:first-child {
+  margin-top: 0;
+}
+
+@media (max-width: 1024px) {
+  .workspace {
+    grid-template-columns: 1fr;
+  }
+
+  .lesson-header {
+    flex-direction: column;
+  }
+
+  .teacher-controls {
+    min-width: 0;
+    width: 100%;
+  }
+}
+
+@media (max-width: 720px) {
+  .app-shell {
+    padding: var(--space-md);
+  }
+
+  .lesson-header,
+  .panel-shell {
+    padding: var(--space-lg);
+  }
+}

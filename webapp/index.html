@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ESL Lesson App | Units 5 and 6</title>
+    <link rel="stylesheet" href="./styles/tokens.css" />
+    <link rel="stylesheet" href="./styles/base.css" />
+    <link rel="stylesheet" href="./styles/layout.css" />
+    <link rel="stylesheet" href="./styles/tabs.css" />
+    <link rel="stylesheet" href="./styles/activities.css" />
+    <link rel="stylesheet" href="./styles/teacher-ui.css" />
+    <link rel="stylesheet" href="./styles/print.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main-content">Skip to lesson content</a>
+    <div class="app-shell">
+      <header class="lesson-header">
+        <div class="lesson-header__meta">
+          <p class="eyebrow">Live 1-on-1 ESL Lesson</p>
+          <h1>Units 5 + 6 Lesson Flow</h1>
+          <p class="lesson-subtitle">
+            Learner profile: Brazilian adult learner, CEFR A1-A2
+          </p>
+        </div>
+        <section
+          class="teacher-controls"
+          aria-labelledby="teacher-controls-title"
+        >
+          <h2 id="teacher-controls-title">Quick Teacher Controls</h2>
+          <p class="teacher-controls__status" data-role="current-section">
+            Current section: Start
+          </p>
+          <div class="teacher-controls__actions">
+            <button type="button" data-action="prev-tab" disabled>Previous</button>
+            <button type="button" data-action="next-tab" disabled>Next</button>
+            <button type="button" data-action="reset-lesson" disabled>Reset Lesson</button>
+            <button type="button" data-action="toggle-support" disabled>Toggle Notes</button>
+          </div>
+        </section>
+      </header>
+
+      <div class="workspace">
+        <main id="main-content" class="lesson-main">
+          <nav class="tabs-nav" aria-label="Lesson sections">
+            <div role="tablist" aria-label="Lesson tabs" class="tablist">
+              <button
+                id="tab-start"
+                role="tab"
+                class="tab is-active"
+                aria-selected="true"
+                aria-controls="panel-start"
+                tabindex="0"
+                data-tab-target="panel-start"
+              >
+                Start
+              </button>
+              <button
+                id="tab-country"
+                role="tab"
+                class="tab"
+                aria-selected="false"
+                aria-controls="panel-country"
+                tabindex="-1"
+                data-tab-target="panel-country"
+              >
+                In My Country
+              </button>
+              <button
+                id="tab-these-days"
+                role="tab"
+                class="tab"
+                aria-selected="false"
+                aria-controls="panel-these-days"
+                tabindex="-1"
+                data-tab-target="panel-these-days"
+              >
+                These Days
+              </button>
+              <button
+                id="tab-habits"
+                role="tab"
+                class="tab"
+                aria-selected="false"
+                aria-controls="panel-habits"
+                tabindex="-1"
+                data-tab-target="panel-habits"
+              >
+                Your Habits
+              </button>
+              <button
+                id="tab-sports"
+                role="tab"
+                class="tab"
+                aria-selected="false"
+                aria-controls="panel-sports"
+                tabindex="-1"
+                data-tab-target="panel-sports"
+              >
+                Sports Survey
+              </button>
+              <button
+                id="tab-pronunciation"
+                role="tab"
+                class="tab"
+                aria-selected="false"
+                aria-controls="panel-pronunciation"
+                tabindex="-1"
+                data-tab-target="panel-pronunciation"
+              >
+                Pronunciation Lab
+              </button>
+              <button
+                id="tab-wrap-up"
+                role="tab"
+                class="tab"
+                aria-selected="false"
+                aria-controls="panel-wrap-up"
+                tabindex="-1"
+                data-tab-target="panel-wrap-up"
+              >
+                Wrap-Up
+              </button>
+            </div>
+          </nav>
+
+          <section class="tabpanels">
+            <section
+              id="panel-start"
+              role="tabpanel"
+              class="tabpanel"
+              aria-labelledby="tab-start"
+              tabindex="0"
+            >
+              <div class="panel-shell">
+                <h2>Start</h2>
+                <p>Scaffold ready. Lesson content will be added in a later step.</p>
+              </div>
+            </section>
+
+            <section
+              id="panel-country"
+              role="tabpanel"
+              class="tabpanel"
+              aria-labelledby="tab-country"
+              tabindex="0"
+              hidden
+            >
+              <div class="panel-shell">
+                <h2>In My Country</h2>
+                <p>Empty lesson panel scaffold.</p>
+              </div>
+            </section>
+
+            <section
+              id="panel-these-days"
+              role="tabpanel"
+              class="tabpanel"
+              aria-labelledby="tab-these-days"
+              tabindex="0"
+              hidden
+            >
+              <div class="panel-shell">
+                <h2>These Days</h2>
+                <p>Empty lesson panel scaffold.</p>
+              </div>
+            </section>
+
+            <section
+              id="panel-habits"
+              role="tabpanel"
+              class="tabpanel"
+              aria-labelledby="tab-habits"
+              tabindex="0"
+              hidden
+            >
+              <div class="panel-shell">
+                <h2>Your Habits</h2>
+                <p>Empty lesson panel scaffold.</p>
+              </div>
+            </section>
+
+            <section
+              id="panel-sports"
+              role="tabpanel"
+              class="tabpanel"
+              aria-labelledby="tab-sports"
+              tabindex="0"
+              hidden
+            >
+              <div class="panel-shell">
+                <h2>Sports Survey</h2>
+                <p>Empty lesson panel scaffold.</p>
+              </div>
+            </section>
+
+            <section
+              id="panel-pronunciation"
+              role="tabpanel"
+              class="tabpanel"
+              aria-labelledby="tab-pronunciation"
+              tabindex="0"
+              hidden
+            >
+              <div class="panel-shell">
+                <h2>Pronunciation Lab</h2>
+                <p>Empty lesson panel scaffold.</p>
+              </div>
+            </section>
+
+            <section
+              id="panel-wrap-up"
+              role="tabpanel"
+              class="tabpanel"
+              aria-labelledby="tab-wrap-up"
+              tabindex="0"
+              hidden
+            >
+              <div class="panel-shell">
+                <h2>Wrap-Up</h2>
+                <p>Empty lesson panel scaffold.</p>
+              </div>
+            </section>
+          </section>
+        </main>
+
+        <aside class="teacher-support" aria-labelledby="teacher-support-title">
+          <details class="teacher-support__panel" open>
+            <summary id="teacher-support-title">Teacher Support</summary>
+            <div class="teacher-support__content">
+              <p>Loading teacher support...</p>
+            </div>
+          </details>
+        </aside>
+      </div>
+    </div>
+
+    <script type="module" src="./scripts/app.js"></script>
+  </body>
+</html>

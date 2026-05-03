@@ -1,0 +1,86 @@
+{
+  "tab_id": "start",
+  "title": "Start",
+  "lesson_stage": "Engage",
+  "stage_note": "Warm up with quick noticing and low-pressure speaking.",
+  "tab_purpose": "Open the lesson with visual inference and a short model of the target language.",
+  "activities": [
+    {
+      "id": "start_visual_inference",
+      "title": "First Impressions",
+      "activity_type": "picture_description",
+      "renderer": "renderPictureDescription",
+      "difficulty": 1,
+      "feedback_mode": "self_check",
+      "attempts_max": null,
+      "learner_task": "Look, guess, and say a few full sentences before you check anything.",
+      "activity_purpose": "Build confidence and activate today's topic.",
+      "model_language": [
+        "I think this person is working from a cafe these days.",
+        "Maybe they go to the gym after work.",
+        "It looks like they have a busy routine."
+      ],
+      "media": {
+        "type": "image",
+        "src": "assets/images/generated/start-coworking-routine.png",
+        "alt": "An adult working in a cafe with a laptop, coffee, a gym bag, and a phone on the table"
+      },
+      "scaffold_steps": {
+        "step1": "modeled",
+        "step2": "guided",
+        "step3": "independent"
+      },
+      "prompts": [
+        {
+          "id": "start-p1",
+          "stem": "What do you think this person is doing these days?",
+          "min_words": 6
+        },
+        {
+          "id": "start-p2",
+          "stem": "What details show that this person has a busy routine?",
+          "min_words": 8
+        },
+        {
+          "id": "start-p3",
+          "stem": "What habits can you guess from this scene?",
+          "min_words": 6
+        }
+      ],
+      "teacher_followups": [
+        "Ask for one full sentence with 'these days'.",
+        "Ask the learner to justify each guess with visual evidence.",
+        "Push one personalized comparison: 'Are you like this person?'"
+      ],
+      "teacher_notes": "Keep this oral and light. Do not over-correct yet.",
+      "expansion_prompts": [
+        "Add one more detail.",
+        "What makes you think that?",
+        "Is your routine similar?"
+      ]
+    }
+  ],
+  "audio_models": [
+    {
+      "id": "start_model_dialogue",
+      "title": "Model Dialogue",
+      "learner_copy": [
+        "Listen to the dialogue.",
+        "Notice still, now, and frequency expressions."
+      ],
+      "media": {
+        "type": "audio",
+        "src": "assets/audio/generated/model-dialogue-01.wav"
+      },
+      "transcript_lines": [
+        "A: Are you still working at the hotel these days?",
+        "B: No, I'm not. I'm working from home now.",
+        "A: Nice. Do you like it?",
+        "B: Yeah, I do. I have more flexibility now, and I go to the gym twice a week.",
+        "A: Really? How often do you watch soccer on TV?",
+        "B: Not very often, but I sometimes watch it on weekends."
+      ],
+      "teacher_notes": "Play once for gist, then pull out 'still', 'now', and the frequency expression."
+    }
+  ]
+}

@@ -1,0 +1,59 @@
+.teacher-support {
+  position: sticky;
+  top: var(--space-md);
+}
+
+.teacher-support__panel {
+  border: var(--border-default);
+  border-radius: var(--radius-lg);
+  background: rgba(255, 255, 255, 0.95);
+  box-shadow: var(--shadow-card);
+  overflow: hidden;
+}
+
+.teacher-support__panel summary {
+  padding: var(--space-md) var(--space-lg);
+  font-weight: 700;
+  cursor: pointer;
+  background: var(--color-accent-soft);
+  color: var(--color-accent);
+}
+
+.teacher-support__content {
+  padding: var(--space-lg);
+}
+
+.teacher-support__content h2 {
+  margin-bottom: var(--space-xs);
+  font-size: var(--font-size-300);
+}
+
+.teacher-support__content section + section {
+  margin-top: var(--space-lg);
+}
+
+.teacher-support__content ul {
+  padding-left: 1.2rem;
+  margin-bottom: 0;
+}
+
+.teacher-support__lead {
+  margin-bottom: var(--space-lg);
+  color: var(--color-muted);
+}
+
+.teacher-panel-section {
+  padding-top: var(--space-md);
+  border-top: var(--border-default);
+}
+
+.teacher-panel-section--snapshot {
+  padding-top: 0;
+  border-top: 0;
+}
+
+@media (max-width: 1024px) {
+  .teacher-support {
+    position: static;
+  }
+}

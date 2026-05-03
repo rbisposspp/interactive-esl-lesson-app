@@ -1,0 +1,187 @@
+{
+  "tab_id": "pronunciation-lab",
+  "title": "Pronunciation Lab",
+  "lesson_stage": "Support",
+  "stage_note": "Clean up a few high-value forms and say them more naturally.",
+  "tab_purpose": "Notice common spoken forms and repair high-frequency form problems from the lesson.",
+  "audio_models": [
+    {
+      "id": "pronunciation_focus_chunks",
+      "title": "Listen and Repeat",
+      "learner_copy": [
+        "Listen.",
+        "Repeat the chunks.",
+        "Say it again more naturally."
+      ],
+      "teacher_notes": "Use one short chunk at a time. Quick repeat, then connect one chunk to a real answer.",
+      "chunks": [
+        {
+          "id": "pronunciation-chunk-01",
+          "text": "She's working at a clothing store now.",
+          "media": {
+            "type": "audio",
+            "src": "assets/audio/generated/pronunciation-chunk-01.wav"
+          }
+        },
+        {
+          "id": "pronunciation-chunk-02",
+          "text": "They're living in New York now.",
+          "media": {
+            "type": "audio",
+            "src": "assets/audio/generated/pronunciation-chunk-02.wav"
+          }
+        },
+        {
+          "id": "pronunciation-chunk-03",
+          "text": "How often do you go to the gym?",
+          "media": {
+            "type": "audio",
+            "src": "assets/audio/generated/pronunciation-chunk-03.wav"
+          }
+        },
+        {
+          "id": "pronunciation-chunk-04",
+          "text": "Twice a week.",
+          "media": {
+            "type": "audio",
+            "src": "assets/audio/generated/pronunciation-chunk-04.wav"
+          }
+        },
+        {
+          "id": "pronunciation-chunk-05",
+          "text": "I sometimes watch soccer on weekends.",
+          "media": {
+            "type": "audio",
+            "src": "assets/audio/generated/pronunciation-chunk-05.wav"
+          }
+        }
+      ]
+    }
+  ],
+  "activities": [
+    {
+      "id": "pronunciation_contraction_fix",
+      "title": "Say It More Naturally",
+      "activity_type": "error_correction",
+      "renderer": "renderErrorCorrection",
+      "difficulty": 2,
+      "feedback_mode": "instant_check",
+      "attempts_max": 2,
+      "learner_task": "Fix the form, then repeat it with natural rhythm.",
+      "activity_purpose": "Strengthen contractions and short negative answers used in conversation.",
+      "model_language": [
+        "She's working at a clothing store now.",
+        "They're living in New York now.",
+        "No, he isn't."
+      ],
+      "correction_focus": [
+        "missing contraction",
+        "negative contraction"
+      ],
+      "hint": {
+        "text": "Listen for the contraction or missing helping verb.",
+        "trigger": "after_first_wrong_attempt"
+      },
+      "items": [
+        {
+          "id": "pron-e1",
+          "sentence": "She working at a clothing store now.",
+          "error_span": [
+            "She"
+          ],
+          "correct_form": "She's",
+          "error_type": "missing contraction"
+        },
+        {
+          "id": "pron-e2",
+          "sentence": "They living in New York now.",
+          "error_span": [
+            "They"
+          ],
+          "correct_form": "They're",
+          "error_type": "missing contraction"
+        },
+        {
+          "id": "pron-e3",
+          "sentence": "No, he not.",
+          "error_span": [
+            "not"
+          ],
+          "correct_form": "isn't",
+          "error_type": "negative contraction"
+        },
+        {
+          "id": "pron-e4",
+          "sentence": "No, they not.",
+          "error_span": [
+            "not"
+          ],
+          "correct_form": "aren't",
+          "error_type": "negative contraction"
+        }
+      ],
+      "teacher_followups": [
+        "Have the learner repeat the corrected sentence with natural rhythm.",
+        "Contrast the full form and the contraction once, then move on."
+      ],
+      "teacher_notes": "This aligns with the planned contractions audio focus."
+    },
+    {
+      "id": "pronunciation_listen_and_choose",
+      "title": "Choose the Natural Version",
+      "activity_type": "quiz",
+      "renderer": "renderQuiz",
+      "difficulty": 1,
+      "feedback_mode": "submit_check",
+      "attempts_max": 2,
+      "single_answer": true,
+      "learner_task": "Choose the most natural option, then repeat it clearly.",
+      "activity_purpose": "Reinforce natural question rhythm and frequent chunks.",
+      "model_language": [
+        "How often do you go to the gym?",
+        "Yes, I do.",
+        "twice a week"
+      ],
+      "items": [
+        {
+          "id": "pron-q1",
+          "prompt": "Choose the most natural question.",
+          "choices": [
+            "How often do you go to the gym?",
+            "How often you go to the gym?",
+            "How often are you go to the gym?",
+            "How often do you going to the gym?"
+          ],
+          "correct_answer": "How often do you go to the gym?"
+        },
+        {
+          "id": "pron-q2",
+          "prompt": "Choose the most natural short answer.",
+          "choices": [
+            "Yes, I do.",
+            "Yes, I am.",
+            "Yes, I does.",
+            "Yes, I doing."
+          ],
+          "correct_answer": "Yes, I do."
+        },
+        {
+          "id": "pron-q3",
+          "prompt": "Choose the most natural frequency expression.",
+          "choices": [
+            "twice a week",
+            "two times in the week",
+            "two times at week",
+            "two week times"
+          ],
+          "correct_answer": "twice a week"
+        }
+      ],
+      "teacher_followups": [
+        "Ask the learner to repeat the correct option with clear rhythm.",
+        "Drill the chunk 'How often do you...?' as one unit."
+      ],
+      "teacher_notes": "Use this to reinforce rhythm and common correction patterns, not test-taking."
+    }
+  ]
+}

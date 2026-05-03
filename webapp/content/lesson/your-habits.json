@@ -1,0 +1,179 @@
+{
+  "tab_id": "your-habits",
+  "title": "Your Habits",
+  "lesson_stage": "Guided Practice",
+  "stage_note": "Build the question forms, then use them in natural answers.",
+  "tab_purpose": "Build frequency questions accurately and fix common form errors before personalized speaking.",
+  "activities": [
+    {
+      "id": "habits_question_scramble",
+      "title": "Build the Question",
+      "activity_type": "scramble",
+      "renderer": "renderScramble",
+      "difficulty": 2,
+      "feedback_mode": "instant_check",
+      "attempts_max": 3,
+      "learner_task": "Write the question in the correct order, then answer it aloud.",
+      "activity_purpose": "Stabilize question form before freer habit talk.",
+      "model_language": [
+        "How often do you go to the gym?",
+        "Do you ever play tennis?"
+      ],
+      "hint": {
+        "text": "Look for the auxiliary 'do' and the frequency phrase.",
+        "trigger": "after_first_wrong_attempt"
+      },
+      "items": [
+        {
+          "id": "habits-s1",
+          "tokens": [
+            "Do",
+            "you",
+            "ever",
+            "play",
+            "tennis"
+          ],
+          "correct_order": [
+            "Do",
+            "you",
+            "ever",
+            "play",
+            "tennis"
+          ]
+        },
+        {
+          "id": "habits-s2",
+          "tokens": [
+            "How",
+            "often",
+            "do",
+            "you",
+            "go",
+            "to",
+            "the",
+            "gym"
+          ],
+          "correct_order": [
+            "How",
+            "often",
+            "do",
+            "you",
+            "go",
+            "to",
+            "the",
+            "gym"
+          ]
+        },
+        {
+          "id": "habits-s3",
+          "tokens": [
+            "How",
+            "often",
+            "do",
+            "you",
+            "take",
+            "long",
+            "walks"
+          ],
+          "correct_order": [
+            "How",
+            "often",
+            "do",
+            "you",
+            "take",
+            "long",
+            "walks"
+          ]
+        },
+        {
+          "id": "habits-s4",
+          "tokens": [
+            "Do",
+            "you",
+            "watch",
+            "TV",
+            "every",
+            "day"
+          ],
+          "correct_order": [
+            "Do",
+            "you",
+            "watch",
+            "TV",
+            "every",
+            "day"
+          ]
+        }
+      ],
+      "teacher_followups": [
+        "After each correct order, ask the learner to answer the question aloud.",
+        "Ask for one extra frequency detail after the short answer."
+      ],
+      "teacher_notes": "These four questions come directly from the Unit 6 answer key."
+    },
+    {
+      "id": "habits_form_error_correction",
+      "title": "Fix the Form",
+      "activity_type": "error_correction",
+      "renderer": "renderErrorCorrection",
+      "difficulty": 2,
+      "feedback_mode": "instant_check",
+      "attempts_max": 2,
+      "learner_task": "Fix the sentence, then say the corrected version naturally.",
+      "activity_purpose": "Catch common errors before they appear in freer speaking.",
+      "correction_focus": [
+        "missing auxiliary",
+        "present continuous form",
+        "quantifier structure",
+        "article use"
+      ],
+      "hint": {
+        "text": "Check the helper word or the verb form.",
+        "trigger": "after_first_wrong_attempt"
+      },
+      "items": [
+        {
+          "id": "habits-e1",
+          "sentence": "How often you go to the gym?",
+          "error_span": [
+            "you"
+          ],
+          "correct_form": "do you",
+          "error_type": "missing auxiliary"
+        },
+        {
+          "id": "habits-e2",
+          "sentence": "She work at home these days.",
+          "error_span": [
+            "work"
+          ],
+          "correct_form": "is working",
+          "error_type": "present continuous form"
+        },
+        {
+          "id": "habits-e3",
+          "sentence": "Most of people watch soccer.",
+          "error_span": [
+            "of"
+          ],
+          "correct_form": "",
+          "error_type": "quantifier structure"
+        },
+        {
+          "id": "habits-e4",
+          "sentence": "I go to gym twice a week.",
+          "error_span": [
+            "gym"
+          ],
+          "correct_form": "the gym",
+          "error_type": "article use"
+        }
+      ],
+      "teacher_followups": [
+        "Ask the learner to say the corrected sentence naturally.",
+        "Ask which mistake feels most common in their own English."
+      ],
+      "teacher_notes": "Use the correction notes practically. Do not turn this into a grammar lecture."
+    }
+  ]
+}

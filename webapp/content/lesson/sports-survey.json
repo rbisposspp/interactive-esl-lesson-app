@@ -1,0 +1,109 @@
+{
+  "tab_id": "sports-survey",
+  "title": "Sports Survey",
+  "lesson_stage": "Activation",
+  "stage_note": "Use today's language more freely with habits, opinions, and comparison.",
+  "tab_purpose": "Use sports and routine language for inference, comparison, and spoken preference ranking.",
+  "activities": [
+    {
+      "id": "sports_visual_inference",
+      "title": "Sports in the Scene",
+      "activity_type": "picture_description",
+      "renderer": "renderPictureDescription",
+      "difficulty": 1,
+      "feedback_mode": "self_check",
+      "attempts_max": null,
+      "learner_task": "Describe what you notice, then connect the topic to your own habits.",
+      "activity_purpose": "Open the sports theme through observation and personal response.",
+      "model_language": [
+        "I think soccer is the most popular here.",
+        "This person probably goes to the gym regularly.",
+        "I sometimes watch soccer, but I rarely play it."
+      ],
+      "media": {
+        "type": "image",
+        "src": "assets/images/generated/sports-survey-community-scene.webp",
+        "alt": "Adults in a community sports center swimming, stretching, watching soccer, and holding sports equipment"
+      },
+      "scaffold_steps": {
+        "step1": "modeled",
+        "step2": "guided",
+        "step3": "independent"
+      },
+      "prompts": [
+        {
+          "id": "sports-p1",
+          "stem": "Which sport do you think is most popular in this place?",
+          "min_words": 6
+        },
+        {
+          "id": "sports-p2",
+          "stem": "Who probably goes to the gym regularly?",
+          "min_words": 6
+        },
+        {
+          "id": "sports-p3",
+          "stem": "What sports do you ever do or watch?",
+          "min_words": 8
+        }
+      ],
+      "teacher_followups": [
+        "Ask the learner to compare the scene with their real habits.",
+        "Ask for one answer with 'I sometimes...' or 'I never...'"
+      ],
+      "teacher_notes": "Use this to open the sports topic before any ranking or survey language.",
+      "expansion_prompts": [
+        "Compare with your week.",
+        "Which habit is healthiest?",
+        "Tell me why."
+      ]
+    },
+    {
+      "id": "sports_habits_ranking",
+      "title": "Your Sports Routine",
+      "activity_type": "ranking",
+      "renderer": "renderRanking",
+      "difficulty": 2,
+      "feedback_mode": "teacher_led",
+      "attempts_max": null,
+      "learner_task": "Rank the activities for your real life, then explain and compare.",
+      "activity_purpose": "Move into freer spoken reporting and preference language.",
+      "model_language": [
+        "For me, this should go first because...",
+        "I do this more often than that.",
+        "Last year it was different."
+      ],
+      "items": [
+        {
+          "id": "sports-r1",
+          "text": "going to the gym"
+        },
+        {
+          "id": "sports-r2",
+          "text": "watching soccer on TV"
+        },
+        {
+          "id": "sports-r3",
+          "text": "taking long walks"
+        },
+        {
+          "id": "sports-r4",
+          "text": "playing tennis"
+        }
+      ],
+      "suggested_order": [
+        "sports-r3",
+        "sports-r1",
+        "sports-r2",
+        "sports-r4"
+      ],
+      "suggested_order_rationale": "This sample order ranks the activities from most likely to least likely for a typical adult routine, but the teacher should invite personalization.",
+      "teacher_followups": [
+        "Ask the learner to rank these for their own week.",
+        "Ask two follow-up questions: 'How often?' and 'Why?'",
+        "Add up to two custom sports questions in discussion."
+      ],
+      "teacher_notes": "Answers vary. Treat this as guided speaking, not strict correctness."
+    }
+  ]
+}

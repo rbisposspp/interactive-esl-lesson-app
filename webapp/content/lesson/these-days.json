@@ -1,0 +1,134 @@
+{
+  "tab_id": "these-days",
+  "title": "These Days",
+  "lesson_stage": "Guided Study",
+  "stage_note": "Move from controlled form to spoken comparison and personalization.",
+  "tab_purpose": "Practice present continuous for current changes and compare past and present routines.",
+  "activities": [
+    {
+      "id": "these_days_change_quiz",
+      "title": "Current Changes",
+      "activity_type": "quiz",
+      "renderer": "renderQuiz",
+      "difficulty": 2,
+      "feedback_mode": "submit_check",
+      "attempts_max": 2,
+      "single_answer": true,
+      "learner_task": "Choose the best sentence, then say it again from memory.",
+      "activity_purpose": "Reinforce present continuous for temporary current situations.",
+      "model_language": [
+        "She is working at a clothing store now.",
+        "They are living in New York now.",
+        "He is going to Central College now."
+      ],
+      "hint": {
+        "text": "Use the present continuous for a current temporary situation.",
+        "trigger": "after_first_wrong_attempt"
+      },
+      "items": [
+        {
+          "id": "these-q1",
+          "prompt": "Lucy works in a clothing store now. Choose the best sentence.",
+          "choices": [
+            "She is working at a clothing store now.",
+            "She works at a clothing store now every day.",
+            "She working at a clothing store now.",
+            "She still work at a clothing store now."
+          ],
+          "correct_answer": "She is working at a clothing store now."
+        },
+        {
+          "id": "these-q2",
+          "prompt": "Fred and Anne live in New York now. Choose the best sentence.",
+          "choices": [
+            "They are living in New York now.",
+            "They living in New York now.",
+            "They are live in New York now.",
+            "They still living in New York now."
+          ],
+          "correct_answer": "They are living in New York now."
+        },
+        {
+          "id": "these-q3",
+          "prompt": "Sue and Rod study Spanish now. Choose the best sentence.",
+          "choices": [
+            "They are studying Spanish now.",
+            "They studying Spanish now.",
+            "They are study Spanish now.",
+            "They still study now Spanish."
+          ],
+          "correct_answer": "They are studying Spanish now."
+        },
+        {
+          "id": "these-q4",
+          "prompt": "Zach goes to Central College now. Choose the best sentence.",
+          "choices": [
+            "He is going to Central College now.",
+            "He going to Central College now.",
+            "He is go to Central College now.",
+            "He still goes now to Central College."
+          ],
+          "correct_answer": "He is going to Central College now."
+        }
+      ],
+      "teacher_followups": [
+        "After each answer, ask the learner to say the sentence aloud from memory.",
+        "Add one contrast prompt with 'still' or 'not anymore'."
+      ],
+      "teacher_notes": "These items come directly from the answer guidance for the Unit 5 change activity."
+    },
+    {
+      "id": "these_days_visual_change",
+      "title": "What Has Changed?",
+      "activity_type": "picture_description",
+      "renderer": "renderPictureDescription",
+      "difficulty": 2,
+      "feedback_mode": "self_check",
+      "attempts_max": null,
+      "learner_task": "Describe the change, compare past and present, and add one personal connection.",
+      "activity_purpose": "Shift from sentence-level practice to guided communication.",
+      "model_language": [
+        "These days, this person is studying at home.",
+        "Now they are working differently.",
+        "Maybe they still go out sometimes."
+      ],
+      "media": {
+        "type": "image",
+        "src": "assets/images/generated/these-days-routine-change.png",
+        "alt": "An adult at home with a laptop, study notes, and exercise clothes that suggest a changed routine"
+      },
+      "scaffold_steps": {
+        "step1": "modeled",
+        "step2": "guided",
+        "step3": "independent"
+      },
+      "prompts": [
+        {
+          "id": "these-p1",
+          "stem": "What has changed in this person's life?",
+          "min_words": 6
+        },
+        {
+          "id": "these-p2",
+          "stem": "Make one sentence with 'these days' and one with 'now'.",
+          "min_words": 10
+        },
+        {
+          "id": "these-p3",
+          "stem": "What do you think this person is still doing?",
+          "min_words": 6
+        }
+      ],
+      "teacher_followups": [
+        "Ask the learner to compare the picture with their own life now.",
+        "Ask one follow-up question with 'Are you still...?'"
+      ],
+      "teacher_notes": "Soft validation only. Prioritize fuller spoken answers.",
+      "expansion_prompts": [
+        "Compare with your life now.",
+        "What was different before?",
+        "Ask one follow-up question."
+      ]
+    }
+  ]
+}

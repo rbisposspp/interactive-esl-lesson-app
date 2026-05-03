@@ -1,0 +1,80 @@
+{
+  "lesson_id": "esl-units-5-6-live-lesson",
+  "target_language": [
+    "most / some / few / no",
+    "What are you doing these days?",
+    "Are you still...?",
+    "How often do you...?",
+    "twice a week / sometimes / not very often"
+  ],
+  "validation_policy": {
+    "auto_check": [
+      "quiz",
+      "scramble",
+      "error_correction"
+    ],
+    "self_check_or_teacher_led": [
+      "picture_description",
+      "ranking"
+    ],
+    "notes": "Use hard validation for fixed form. Use soft validation for speaking and answers that vary."
+  },
+  "answer_key": {
+    "unit_5_changes": [
+      "Lucy -> She is working at a clothing store now.",
+      "Fred and Anne -> They are living in New York now.",
+      "Sue and Rod -> They are studying Spanish now.",
+      "Zach -> He is going to Central College now."
+    ],
+    "unit_6_habits_questions": [
+      "Do you ever play tennis?",
+      "How often do you go to the gym?",
+      "How often do you take long walks?",
+      "Do you watch TV every day?"
+    ]
+  },
+  "common_error_notes": [
+    "How often you go...? -> add 'do'",
+    "She work now -> use 'is working'",
+    "Most of people -> use 'Most people'",
+    "I go to gym -> 'the gym' is usually more natural",
+    "two times in the week -> prefer 'twice a week'"
+  ],
+  "teaching_moves": [
+    "Say it first, then check.",
+    "Push one more detail after short answers.",
+    "Use the ranking tasks for justification, not only ordering.",
+    "Keep correction concise during speaking-first tasks."
+  ],
+  "fast_followups": [
+    "Why?",
+    "Tell me a little more.",
+    "Compare it with your city.",
+    "Compare it with your routine now.",
+    "What about last year?",
+    "Ask me one question."
+  ],
+  "correction_focus": [
+    "question form with do",
+    "present continuous for current changes",
+    "quantifiers: most / some / few / no",
+    "natural frequency language",
+    "contractions in short spoken answers"
+  ],
+  "asset_references": {
+    "image_placeholders": [
+      "assets/images/generated/start-coworking-routine.png",
+      "assets/images/generated/these-days-routine-change.png",
+      "assets/images/generated/sports-survey-community-scene.webp",
+      "assets/images/generated/wrap-up-video-call-scene.webp"
+    ],
+    "audio_placeholders": [
+      "assets/audio/generated/model-dialogue-01.wav",
+      "assets/audio/generated/pronunciation-chunk-01.wav",
+      "assets/audio/generated/pronunciation-chunk-02.wav",
+      "assets/audio/generated/pronunciation-chunk-03.wav",
+      "assets/audio/generated/pronunciation-chunk-04.wav",
+      "assets/audio/generated/pronunciation-chunk-05.wav"
+    ]
+  }
+}

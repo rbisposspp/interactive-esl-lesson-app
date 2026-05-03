@@ -1,0 +1,31 @@
+@media print {
+  body {
+    background: #ffffff;
+    color: #000000;
+  }
+
+  .app-shell {
+    max-width: none;
+    padding: 0;
+  }
+
+  .tabs-nav,
+  .teacher-controls,
+  .teacher-support,
+  .skip-link {
+    display: none !important;
+  }
+
+  .lesson-header,
+  .panel-shell {
+    box-shadow: none;
+    border: 1px solid #000000;
+    background: #ffffff;
+  }
+
+  .tabpanel {
+    display: block !important;
+    page-break-inside: avoid;
+    margin-bottom: 1rem;
+  }
+}

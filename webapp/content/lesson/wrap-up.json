@@ -1,0 +1,108 @@
+{
+  "tab_id": "wrap-up",
+  "title": "Wrap-Up",
+  "lesson_stage": "Freer Speaking",
+  "stage_note": "Finish with reflection, personalization, and a short communicative push.",
+  "tab_purpose": "Finish with spoken reflection, personalization, and a simple lesson recap.",
+  "activities": [
+    {
+      "id": "wrap_up_priority_ranking",
+      "title": "What Feels Stronger Now?",
+      "activity_type": "ranking",
+      "renderer": "renderRanking",
+      "difficulty": 1,
+      "feedback_mode": "teacher_led",
+      "attempts_max": null,
+      "learner_task": "Rank the skills, then explain what feels easier and why.",
+      "activity_purpose": "Turn review into spoken reflection instead of a test.",
+      "model_language": [
+        "This feels easier now because...",
+        "I still need more practice with...",
+        "This was useful for me today."
+      ],
+      "items": [
+        {
+          "id": "wrap-r1",
+          "text": "talk about what you are doing these days"
+        },
+        {
+          "id": "wrap-r2",
+          "text": "ask about habits with 'How often...?'"
+        },
+        {
+          "id": "wrap-r3",
+          "text": "use quantifiers like most, some, and few"
+        },
+        {
+          "id": "wrap-r4",
+          "text": "describe sports habits naturally"
+        }
+      ],
+      "suggested_order": [
+        "wrap-r1",
+        "wrap-r2",
+        "wrap-r3",
+        "wrap-r4"
+      ],
+      "suggested_order_rationale": "This suggested order moves from the central change-language target to supporting communicative tools from the lesson.",
+      "teacher_followups": [
+        "Ask which skill feels easiest now and which still needs practice.",
+        "Ask for one example sentence for the top two items."
+      ],
+      "teacher_notes": "Treat the ranking as reflection. There is no single correct personal order."
+    },
+    {
+      "id": "wrap_up_final_speaking",
+      "title": "Final Catch-Up",
+      "activity_type": "picture_description",
+      "renderer": "renderPictureDescription",
+      "difficulty": 2,
+      "feedback_mode": "self_check",
+      "attempts_max": null,
+      "learner_task": "Speak for longer: ask, describe, and add habits or sports details.",
+      "activity_purpose": "End the lesson with confidence and freer communication.",
+      "model_language": [
+        "What are you doing these days?",
+        "Are you still working in the same place?",
+        "How often do you do sports now?"
+      ],
+      "media": {
+        "type": "image",
+        "src": "assets/images/generated/wrap-up-video-call-scene.webp",
+        "alt": "An adult on a home video call with work and sports items nearby"
+      },
+      "scaffold_steps": {
+        "step1": "modeled",
+        "step2": "guided",
+        "step3": "independent"
+      },
+      "prompts": [
+        {
+          "id": "wrap-p1",
+          "stem": "Imagine this is an old friend. What would you ask first?",
+          "min_words": 6
+        },
+        {
+          "id": "wrap-p2",
+          "stem": "What is this person doing these days?",
+          "min_words": 6
+        },
+        {
+          "id": "wrap-p3",
+          "stem": "Say two sentences about habits or sports in this person's life.",
+          "min_words": 10
+        }
+      ],
+      "teacher_followups": [
+        "Run a short catch-up role-play for one minute.",
+        "Push one quantifier sentence and one frequency sentence."
+      ],
+      "teacher_notes": "Finish with fluency and confidence. Delay heavy correction unless it blocks meaning.",
+      "expansion_prompts": [
+        "Add one more detail.",
+        "Compare with last year.",
+        "Ask a follow-up question."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "assets": [
+    {
+      "id": "model-dialogue-01",
+      "filename": "model-dialogue-01.wav",
+      "model": "gemini-3.1-flash-tts-preview",
+      "mode": "multi_speaker",
+      "purpose": "Model current changes and frequency language for noticing in the Start section.",
+      "speakers": [
+        {
+          "name": "A",
+          "voice": "Orus"
+        },
+        {
+          "name": "B",
+          "voice": "Callirrhoe"
+        }
+      ],
+      "prompt": "Generate a natural adult catch-up conversation for an online ESL lesson. Keep it warm, conversational, and clear. Do not sound robotic or theatrical.",
+      "script": "A: Are you still working at the hotel these days?\nB: No, I'm not. I'm working from home now.\nA: Nice. Do you like it?\nB: Yeah, I do. I have more flexibility now, and I go to the gym twice a week.\nA: Really? How often do you watch soccer on TV?\nB: Not very often, but I sometimes watch it on weekends."
+    },
+    {
+      "id": "pronunciation-focus-01",
+      "filename": "pronunciation-focus-01.wav",
+      "model": "gemini-2.5-pro-tts",
+      "mode": "single_speaker",
+      "voice": "Zubenelgenubi",
+      "purpose": "Support Brazilian learner noticing of contractions, rhythm, and frequency chunks.",
+      "prompt": "Read the following lines in a calm, precise, adult voice. Keep a natural conversational rhythm, speak clearly, and make contractions easy to notice. Add a short pause between each line.",
+      "script": "She's working at a clothing store now. They're living in New York now. No, he isn't. No, they aren't. How often do you go to the gym? Twice a week. I sometimes watch soccer on weekends."
+    }
+  ]
+}

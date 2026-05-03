@@ -1,0 +1,117 @@
+{
+  "tab_id": "in-my-country",
+  "title": "In My Country",
+  "lesson_stage": "Guided Study",
+  "stage_note": "Notice the language first, then move into personal examples.",
+  "tab_purpose": "Practice quantifiers with country and city statements, then justify choices aloud.",
+  "activities": [
+    {
+      "id": "country_quantifier_quiz",
+      "title": "Quantifier Check",
+      "activity_type": "quiz",
+      "renderer": "renderQuiz",
+      "difficulty": 2,
+      "feedback_mode": "submit_check",
+      "attempts_max": 2,
+      "single_answer": true,
+      "learner_task": "Choose the best word, then say one real example aloud.",
+      "activity_purpose": "Clarify the meaning of key quantifiers before freer speaking.",
+      "model_language": [
+        "Most people use smartphones every day.",
+        "Some people work from home.",
+        "Few people play tennis every week."
+      ],
+      "hint": {
+        "text": "Think about quantity from the biggest group to the smallest group.",
+        "trigger": "after_first_wrong_attempt"
+      },
+      "items": [
+        {
+          "id": "country-q1",
+          "prompt": "Which word means a large majority?",
+          "choices": [
+            "most",
+            "few",
+            "no",
+            "some"
+          ],
+          "correct_answer": "most"
+        },
+        {
+          "id": "country-q2",
+          "prompt": "Which word means a small number?",
+          "choices": [
+            "all",
+            "few",
+            "most",
+            "some"
+          ],
+          "correct_answer": "few"
+        },
+        {
+          "id": "country-q3",
+          "prompt": "Complete the idea: 0% means ____ people.",
+          "choices": [
+            "some",
+            "few",
+            "no",
+            "most"
+          ],
+          "correct_answer": "no"
+        }
+      ],
+      "teacher_followups": [
+        "Ask the learner to make one true sentence about Brazil or their city.",
+        "Ask why 'most' and 'some' are different in strength."
+      ],
+      "teacher_notes": "Auto-check the form, then move quickly into speaking."
+    },
+    {
+      "id": "country_quantifier_ranking",
+      "title": "How Strong Is Each Idea?",
+      "activity_type": "ranking",
+      "renderer": "renderRanking",
+      "difficulty": 2,
+      "feedback_mode": "self_check",
+      "attempts_max": null,
+      "learner_task": "Put the statements in order, then explain your choices.",
+      "activity_purpose": "Turn quantifiers into spoken comparison and local examples.",
+      "model_language": [
+        "In my city, this one is more common.",
+        "I would put this higher because...",
+        "This is not true where I live."
+      ],
+      "items": [
+        {
+          "id": "country-r1",
+          "text": "Most people use smartphones every day."
+        },
+        {
+          "id": "country-r2",
+          "text": "Some people work from home these days."
+        },
+        {
+          "id": "country-r3",
+          "text": "Few people play tennis every week."
+        },
+        {
+          "id": "country-r4",
+          "text": "No people use the internet at work."
+        }
+      ],
+      "suggested_order": [
+        "country-r1",
+        "country-r2",
+        "country-r3",
+        "country-r4"
+      ],
+      "suggested_order_rationale": "A practical strength scale from the biggest quantity to the smallest quantity.",
+      "teacher_followups": [
+        "Ask which statements feel true in the learner's city and which do not.",
+        "Ask for a corrected version if the idea is unrealistic.",
+        "Push one sentence with 'In my country...' and one with 'In my city...'"
+      ],
+      "teacher_notes": "Treat this as speaking-led. The suggested order is a support, not a rigid score."
+    }
+  ]
+}

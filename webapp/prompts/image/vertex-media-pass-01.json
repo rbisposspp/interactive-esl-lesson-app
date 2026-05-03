@@ -1,0 +1,19 @@
+{
+  "model": "imagen-4.0-ultra-generate-001",
+  "assets": [
+    {
+      "id": "start-coworking-routine",
+      "filename": "start-coworking-routine.png",
+      "aspect_ratio": "16:9",
+      "purpose": "Launch inference and speaking in the Start section.",
+      "prompt": "Create a realistic editorial lifestyle photo of a modern coworking cafe on a rainy weekday afternoon. A Brazilian adult is sitting at a table with a laptop, notebook, coffee, a subway card, a gym bag, and a phone showing a calendar notification. The scene should feel calm, premium, contemporary, and lived-in rather than generic stock photography. Use natural window light, shallow depth of field, and subtle accents of light blue, medium pink, and dark purple in the environment or objects. The image should suggest a busy modern routine and recent life changes. No visible logos, no readable text, no signage, no watermark, no cartoon look."
+    },
+    {
+      "id": "these-days-routine-change",
+      "filename": "these-days-routine-change.png",
+      "aspect_ratio": "16:9",
+      "purpose": "Support speaking about current routine changes in the These Days section.",
+      "prompt": "Create a realistic editorial home interior scene showing an adult whose routine has changed recently. The image should include a small apartment or home office with a laptop, headphones, online study notes, workout clothes on a chair, and subtle signs of an older office routine such as formal shoes or a train pass on a shelf. The overall feeling should be adult, modern, warm, and believable. Use natural home lighting and restrained light blue, medium pink, and dark purple accents. No visible logos, no readable text, no watermark, no cartoon style, no split-screen graphic treatment."
+    }
+  ]
+}

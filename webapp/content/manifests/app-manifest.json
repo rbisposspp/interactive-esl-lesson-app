@@ -1,0 +1,51 @@
+{
+  "app_id": "esl-units-5-6-live-lesson",
+  "title": "Units 5 and 6 Integrated Lesson",
+  "lesson_mode": "live_1_on_1",
+  "learner_profile": {
+    "audience": "Brazilian adult learner",
+    "cefr": "A1-A2",
+    "delivery": "teacher_led_online"
+  },
+  "teacher_support": {
+    "panel_mode": "side_or_collapsible",
+    "notes_src": "../teacher/teacher-notes.json"
+  },
+  "tabs": [
+    {
+      "id": "start",
+      "label": "Start",
+      "content_src": "../lesson/start.json"
+    },
+    {
+      "id": "in-my-country",
+      "label": "In My Country",
+      "content_src": "../lesson/in-my-country.json"
+    },
+    {
+      "id": "these-days",
+      "label": "These Days",
+      "content_src": "../lesson/these-days.json"
+    },
+    {
+      "id": "your-habits",
+      "label": "Your Habits",
+      "content_src": "../lesson/your-habits.json"
+    },
+    {
+      "id": "sports-survey",
+      "label": "Sports Survey",
+      "content_src": "../lesson/sports-survey.json"
+    },
+    {
+      "id": "pronunciation-lab",
+      "label": "Pronunciation Lab",
+      "content_src": "../lesson/pronunciation-lab.json"
+    },
+    {
+      "id": "wrap-up",
+      "label": "Wrap-Up",
+      "content_src": "../lesson/wrap-up.json"
+    }
+  ]
+}

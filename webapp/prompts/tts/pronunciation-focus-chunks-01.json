@@ -1,0 +1,33 @@
+{
+  "model": "gemini-2.5-pro-tts",
+  "language_code": "en-US",
+  "voice": "Zubenelgenubi",
+  "prompt": "Speak in a calm, clear, adult voice for pronunciation practice. Use a natural rhythm that is slightly slower than everyday conversation. Keep each line easy to repeat, with a clean ending and a short natural pause. Do not sound robotic, dramatic, or exaggerated.",
+  "chunks": [
+    {
+      "id": "pronunciation-chunk-01",
+      "filename": "pronunciation-chunk-01.wav",
+      "text": "She's working at a clothing store now."
+    },
+    {
+      "id": "pronunciation-chunk-02",
+      "filename": "pronunciation-chunk-02.wav",
+      "text": "They're living in New York now."
+    },
+    {
+      "id": "pronunciation-chunk-03",
+      "filename": "pronunciation-chunk-03.wav",
+      "text": "How often do you go to the gym?"
+    },
+    {
+      "id": "pronunciation-chunk-04",
+      "filename": "pronunciation-chunk-04.wav",
+      "text": "Twice a week."
+    },
+    {
+      "id": "pronunciation-chunk-05",
+      "filename": "pronunciation-chunk-05.wav",
+      "text": "I sometimes watch soccer on weekends."
+    }
+  ]
+}
